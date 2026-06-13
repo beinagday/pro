@@ -1,0 +1,437 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en" style="width: 1280px; height: 8080px; overflow: hidden; position: relative;"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>LUMINA NORDIC — Light That Defines Your Space</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface": "#1a1c1c",
+                        "on-surface-variant": "#4c4546",
+                        "inverse-surface": "#2f3131",
+                        "secondary-fixed": "#e3e2e2",
+                        "outline-variant": "#cfc4c5",
+                        "primary-container": "#1b1b1b",
+                        "tertiary-container": "#1b1b1b",
+                        "primary": "#000000",
+                        "on-primary-fixed": "#1b1b1b",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#c6c6c6",
+                        "secondary-container": "#e3e2e2",
+                        "secondary": "#5e5e5e",
+                        "surface-tint": "#5e5e5e",
+                        "on-error": "#ffffff",
+                        "on-secondary-fixed-variant": "#464747",
+                        "on-secondary-fixed": "#1b1c1c",
+                        "on-tertiary-container": "#848484",
+                        "surface-variant": "#e2e2e2",
+                        "tertiary": "#000000",
+                        "surface": "#ffffff",
+                        "surface-bright": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-primary-container": "#848484",
+                        "on-background": "#1a1c1c",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-primary": "#ffffff",
+                        "on-primary-fixed-variant": "#474747",
+                        "background": "#ffffff",
+                        "outline": "#7e7576",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "surface-dim": "#dadada",
+                        "on-secondary-container": "#646464",
+                        "primary-fixed": "#e2e2e2",
+                        "on-secondary": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "secondary-fixed-dim": "#c7c6c6",
+                        "error-container": "#ffdad6",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-error-container": "#93000a",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary-fixed": "#e2e2e2",
+                        "primary-fixed-dim": "#c6c6c6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "margin-mobile": "20px",
+                        "container-max": "1280px",
+                        "margin-desktop": "64px",
+                        "stack-xl": "160px",
+                        "stack-md": "64px",
+                        "stack-sm": "24px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "headline-lg": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "body-md": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "display-lg": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "display-lg-mobile": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "label-sm": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "headline-md": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "body-main": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "caption-caps": ["Helvetica Neue", "Arial", "sans-serif"],
+                        "label-num": ["Helvetica Neue", "Arial", "sans-serif"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.1em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-main": ["15px", {"lineHeight": "24px", "letterSpacing": "0.01em", "fontWeight": "400"}],
+                        "caption-caps": ["11px", {"lineHeight": "16px", "letterSpacing": "0.12em", "fontWeight": "600"}],
+                        "label-num": ["13px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { background-color: #ffffff; color: #1a1c1c; transition: background-color 0.8s ease; font-family: "Helvetica Neue", Arial, sans-serif; }
+        .mode-dot { width: 4px; height: 4px; border-radius: 50%; opacity: 0; transition: opacity 0.3s ease; }
+        .active-mode .mode-dot { opacity: 1; }
+        .line-button { position: relative; display: inline-block; padding-bottom: 2px; }
+        .line-button::after { content: ''; position: absolute; width: 100%; height: 1px; bottom: 0; left: 0; background-color: currentColor; transition: height 0.3s ease; }
+        .line-button:hover::after { height: 2px; }
+        .asymmetric-grid { display: grid; grid-template-columns: repeat(12, 1fr); gap: 32px; }
+        .placeholder-box { border: 1px solid rgba(26, 28, 28, 0.08); background: #f3f3f3; position: relative; overflow: hidden; transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1); }
+        .light-overlay { position: absolute; inset: 0; opacity: 0.2; pointer-events: none; transition: background-color 0.8s ease; }
+    </style>
+</head>
+<body class="font-body-main antialiased overflow-x-hidden bg-white text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-on-surface/5 text-primary">
+<div class="flex justify-between items-center max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-stack-sm">
+<div class="text-headline-md font-headline-md tracking-tighter">GYEONGNAM ALLIANCE</div>
+<div class="hidden md:flex gap-10 items-center">
+<a class="text-caption-caps font-caption-caps border-b border-on-surface pb-0.5 hover:opacity-60 transition-opacity duration-500" href="#">ARCHIVE</a>
+<a class="text-caption-caps font-caption-caps text-on-surface-variant/70 hover:text-on-surface transition-colors duration-500" href="#">MODES</a>
+<a class="text-caption-caps font-caption-caps text-on-surface-variant/70 hover:text-on-surface transition-colors duration-500" href="#">SPECS</a>
+<a class="text-caption-caps font-caption-caps text-on-surface-variant/70 hover:text-on-surface transition-colors duration-500" href="#">CONTACT</a>
+</div>
+<div class="flex items-center">
+<span class="material-symbols-outlined hover:opacity-60 transition-opacity duration-500 cursor-pointer">menu</span>
+</div>
+</div>
+</nav>
+<main class="w-full">
+<!-- S1. Hero Statement -->
+<section class="min-h-screen pt-[120px] pb-stack-xl px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto flex flex-col justify-center items-start" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="w-full grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 flex flex-col justify-end pb-stack-sm">
+<h1 class="text-display-lg-mobile md:text-display-lg font-display-lg leading-tight mb-6">halo</h1>
+<p class="text-headline-md font-headline-md text-on-surface-variant max-w-xl">light that defines your space</p>
+</div>
+<div class="md:col-span-12 mt-12">
+<div class="placeholder-box aspect-[16/7] w-full group">
+<div class="absolute top-4 left-4 text-label-num font-label-num text-on-surface-variant/60">16:7 / RATIO</div>
+<img alt="" class="w-full h-full object-cover transition-transform duration-[2000ms] group-hover:scale-105" data-alt="A large-scale, cinematic interior shot of a minimalist Scandinavian living room at dusk. A sleek, monolithic mood light stands in the corner, casting a soft, warm 2700K glow against a textured off-white wall. The furniture is sparse and organic, with a focus on high-quality wood and neutral fabrics. The lighting is low-key, emphasizing the gradient of shadow and the subtle sculptural form of the lamp." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYeVxjLlGznoNpGwtSNskawiGdTBnJZirA4MmFd6CwG_a71gf47HpgMsTagz_P38hCOo1Mb9dq1smUymwtnYPq2qQ_0ZCqQz0E8dG5v6bRWlOif9dyOI3yh4M-KqHwxvXOsx8_AHm_52TGLTecIIx_b3f1adJQGh5HqgtMt2CpzOCNl8PXplD4vIFAYVDsnmH8MjE_U2GQhsBm2PvflyR86R9V-2pvlb3eza7AozihXCJwcSMuh8rympmHk1SQA2DzkgFRCI2TPYOsiA">
+</div>
+</div>
+</div>
+</section>
+<!-- S2. Project Info -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-gutter border-t border-on-surface/10 pt-stack-sm">
+<div>
+<span class="text-caption-caps font-caption-caps block mb-2 opacity-50">PRODUCT</span>
+<span class="text-label-num font-label-num">HALO</span>
+</div>
+<div>
+<span class="text-caption-caps font-caption-caps block mb-2 opacity-50">YEAR</span>
+<span class="text-label-num font-label-num">2026</span>
+</div>
+<div>
+<span class="text-caption-caps font-caption-caps block mb-2 opacity-50">TEAM</span>
+<span class="text-label-num font-label-num">경남 연합</span>
+</div>
+<div>
+<span class="text-caption-caps font-caption-caps block mb-2 opacity-50">Introduction</span>
+<span class="text-label-num font-label-num">마산, 창원, 울산이라는 서로 다른 지역의 구성원들이 하나의 목표를 위해 뜻을 모아 함께 나아간다는 의미를 담고 있습니다.</span>
+</div>
+</div>
+</section>
+<!-- S3. Signature Object -->
+<section class="pb-stack-xl flex flex-col items-center" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="w-full max-w-[1100px] px-margin-mobile md:px-0">
+<div class="placeholder-box aspect-[4/5] md:aspect-[3/2] w-full mb-stack-sm">
+<div class="absolute top-4 left-4 text-label-num font-label-num text-on-surface-variant/60">3:2 / SIGNATURE</div>
+<img alt="" class="w-full h-full object-cover" data-alt="A close-up studio shot of a minimalist light fixture with a matte gray finish. The lighting is diffused and ethereal, highlighting the perfect circular geometry and smooth texture of the object. The background is a flat, neutral gray, creating a sense of pure focus on the product's form. The image captures the 'Quiet Luxury' aesthetic through subtle tonal shifts and impeccable cleanliness." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAB8aNhbuRGrsT_6ASwG2Tt1PSZutjtM3I86MzLFbdCg57BYaCJ4NW19omuTLyKHC7ohy6N3zyJKzMGs6b2bFXMXw7cxGNMf5zGd5Dq5GvOqFKRN7-gyAhH0uMkeeG-27Kk6kbadBvDzoDwoa1TgSOtQo2Ytosr7YDvZgci_3DWctB2QEu1TGYodFSVlIeNyjhtekvIYx83Jisxx2F3k8xWx3UiwMU8e5L4ipOohssZGReF2BA54syd8JYuppjBYgKJN7BwKhjspAHSww">
+</div>
+<div class="max-w-xl mx-auto text-center">
+<p class="text-headline-md font-headline-md italic">“Defining the boundaries of space through light”</p>
+</div>
+</div>
+</section>
+<!-- S4. Visual Archive -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="text-caption-caps font-caption-caps mb-gutter opacity-50">VISUAL ARCHIVE</div>
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Large -->
+<div class="col-span-12 h-[600px] placeholder-box md:col-span-12">
+<img alt="" class="w-full h-full object-cover" data-alt="A wide-angle lifestyle shot of a modern bedroom with large windows overlooking a misty forest. The Lumina light is placed on a low bedside table, providing a gentle focal point. The color palette is composed of soft whites, cool grays, and natural wood tones. The mood is peaceful and reflective, illustrating how the light integrates into a high-end living environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg6msir812Ie1l7eJ7S0bkGNurJXGx9-20bi9aW3xnKyB83D1vm-LSYfolf1jhmRw7YyYeWJldvGDV9r4qpq0B3REWOM9UBGCWus63xmhOwGyiHIREAnXf0lbBD-HXuZ57XSICyVCkp2gg1JOpjpu3RPb2iSOiVtgGYqNA-lBqa8mtR_PHrz6q02FINyYAkMg0SOOn8Y7jxVD2FeKWVicDU4Q7v7UjkLLFDZHPMC2njCLlai1dMjXnxyA-MleCcyQZ1OtrnE8pCyojqA">
+</div>
+<!-- Medium Stack -->
+<!-- Small details -->
+<div class="col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="aspect-square placeholder-box">
+<img alt="" class="w-full h-full object-cover" data-alt="A minimal top-down view of the control interface for the lighting object. It features a single, integrated touch-sensitive slider with no visible buttons. The styling is extremely clean, using a tone-on-tone color palette. The light reflecting off the interface suggests a premium glass or ceramic material." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDHscyn-lzfDcsvvdmWhUG3Ir-YZ1_unwyn007pBEwndvt_fq5Wb2-8BFCU7lXjtZCjFLQpdBVfjzK3Zb1CEK3vihevmglzuLq43bBI5lRVv6WbGWVPLCFYSF9EOrA0zOxcgHXEsj1kmjVwAjCG24Tw0vjA40f1QkMpf8-iylB6ZE2SKLB1oQoIBMkGM4-orFKTV3JxqIZ5CNO0_RGH9wOqlGTVHjox-yuw-lYwQvX2SLDGSoHZJdLUxzSCaoJiRjNhc8c-LjKH54a1kw">
+</div>
+<div class="aspect-square placeholder-box">
+<img alt="" class="w-full h-full object-cover" data-alt="A stylized shot of the product's cable management system, showcasing how even the power cord is designed as an aesthetic element. The cord is wrapped in a high-quality braided fabric that matches the light's chassis. The image is set against a clean white background, emphasizing the brand's attention to detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXq73sdrWYuW6iTRL1b4JMrOuPjPhdtmvy6GgPavslYafG4BQJUa-iy9kI8LV8QGK8FbXeQukJClk8eW_LJ6daDAmK5gxNgUHkCZEUukaaPBdr4Ce2Q-eG53I5SLI2SBECAapIJiRqCMofrb6vg5bpXV7aFdm-DSnVgW6pZFYqhcBjzpmGHJ-XTQ6EAp57WO7wu-f03zGiXO6r7VZom1aP7LX4Z2tSyrOAx_M8wIRn8hB2RglU4aeB90E7OKAO9tmrPIM9pUF1efWJzw">
+</div>
+<div class="aspect-square placeholder-box">
+<img alt="" class="w-full h-full object-cover" data-alt="An abstract bokeh shot of the light source, showing a soft and perfectly even diffusion. The light appears as a ethereal orb of warm orange and yellow, suggesting a relaxing sunset mood. The photographic style is soft-focus and painterly, evoking a sense of calm and tranquility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBv1UChfaD2lNmsEoiKdCCT8-Q0nI29G-295zRaJm-qEBoHdXNzn-i8QXjZIQUJ_R2j_3D_M0M0QjxNettcoz6r1VChZFE5rOF5ksaW2rLQ7tP7-0doZIl22x_kMJyUnrlLwdmxRe7aWPzafjUy64V0JBCEwTFBDcXTZ1qWROFgtX5VePcv9J1M61PHWJRkS13acTRm_P-573SOL5TKjmZpXuQyoHzajIEbJfW6c-BjF-1iwM4qgE6gctwL4ZYca03okkhSEvU1nd_u8g">
+</div>
+</div>
+</div>
+</section>
+<!-- S5. Modes of Light -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl transition-all duration-1000" id="modes-section" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-4 space-y-8">
+<h3 class="text-caption-caps font-caption-caps opacity-50">MODES OF LIGHT</h3>
+<div class="flex flex-col gap-6">
+<button class="mode-btn active-mode flex items-center gap-4 text-left group" data-mode="relax" onclick="setMode('relax', '#fdf3e7')">
+<div class="mode-dot bg-primary"></div>
+<span class="text-headline-md font-headline-md opacity-40 group-hover:opacity-100 transition-opacity">Relax 2700K</span>
+</button>
+<button class="mode-btn flex items-center gap-4 text-left group" data-mode="focus" onclick="setMode('focus', '#edf2f4')">
+<div class="mode-dot bg-primary"></div>
+<span class="text-headline-md font-headline-md opacity-40 group-hover:opacity-100 transition-opacity">Focus 5000K</span>
+</button>
+<button class="mode-btn flex items-center gap-4 text-left group" data-mode="night" onclick="setMode('night', '#1a1c1b')">
+<div class="mode-dot bg-primary"></div>
+<span class="text-headline-md font-headline-md opacity-40 group-hover:opacity-100 transition-opacity">Night Mode</span>
+</button>
+<button class="mode-btn flex items-center gap-4 text-left group" data-mode="color" onclick="setMode('color', '#f8d7da')">
+<div class="mode-dot bg-primary"></div>
+<span class="text-headline-md font-headline-md opacity-40 group-hover:opacity-100 transition-opacity">Chroma</span>
+</button>
+</div>
+</div>
+<div class="md:col-span-8">
+<div class="placeholder-box aspect-video w-full" id="product-canvas">
+<div class="light-overlay" id="light-glow" style="background-color: #fdf3e7; opacity: 0.3;"></div>
+<img alt="" class="w-full h-full object-cover" data-alt="A minimalist mood light in a dark room, emitting a soft and precise beam of light that defines the surrounding space. The lamp itself is a simple geometric form, almost disappearing into the shadows, while the light it produces becomes the main sculptural element. The image is sophisticated and moody, showcasing the interplay between light and darkness." id="mode-image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3LKpvlUjHa4dkms5z7HlGTwB5Jjm4ek0e8M272g1Y6AEK33a67tuMjJ4lj0FfkCPVRCDln7JT_6q28haCu6BkZpJD5tSHpWcobN575-_9j7FxrEah8MvJgri64s09W0x6WiEkUID-slnUAcUysQogn48wPukK3UaHUP8eeFIxVIULR5b_xCPQfLs-HnJPXJMV1R92x6Z1FoRsLtTQwOzRJAuAw34jeUPkUTqwqOuyCkCO8xTHTUQyob1VMCtXbENbtQ">
+</div>
+</div>
+</div>
+</section>
+<!-- S6. Color Customizer -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+</section>
+<!-- S7. 3D Viewer Placeholder -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="placeholder-box aspect-video w-full flex items-center justify-center group cursor-move">
+<div class="absolute inset-0 bg-on-surface/5"></div>
+
+<img alt="" class="w-full h-full object-cover opacity-20" data-alt="A high-resolution 3D render of a minimalist desk lamp, shown from a slightly elevated 45-degree angle against a neutral studio background. The lamp features a slim neck and a circular head with a diffused light panel. The textures are highly detailed, showing a slight metallic sheen on the base and a soft, matte finish on the head. The lighting is clean and professional, highlighting every curve of the product's design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRnQI08l89eKjiXH3l-wEAm1bpnYPD9ChqhrMop3zn4NHFAXDniL8vc4EL2-DvCm3OWz-nk3SeM0Q5oCqQ_za_VLaEFIOwbcJ5l7cKVBizkiKnXGZE35wXGpS_67Mzz0DcHWKlZP7LoQoGVzdH4wh-asBVhBKScQkz3c0cYy86WTm1zShAArDvQT-5bOrK9V3sqxjUhn1-uoti0YKe-N7oorrLnosMmVWVdXrfV0G4bBQnIpInTlcTYkVDjW_Tdtx5OpgNGEHMXsmtvA">
+</div>
+</section>
+<!-- S8. Material & Finish -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="border-l border-on-surface/10 pl-6 py-4">
+<h4 class="text-caption-caps font-caption-caps mb-4">AEROSPACE ALUMINUM</h4>
+<p class="text-label-num font-label-num leading-relaxed text-on-surface-variant">Structural integrity met with weightless elegance. Precision-milled for thermal efficiency.</p>
+</div>
+<div class="border-l border-on-surface/10 pl-6 py-4">
+<h4 class="text-caption-caps font-caption-caps mb-4">FROSTED POLYMER</h4>
+<p class="text-label-num font-label-num leading-relaxed text-on-surface-variant">Micro-etched diffusion layers create a light that is felt rather than seen. Zero glare.</p>
+</div>
+<div class="border-l border-on-surface/10 pl-6 py-4">
+<h4 class="text-caption-caps font-caption-caps mb-4">HAPTIC SILK</h4>
+<p class="text-label-num font-label-num leading-relaxed text-on-surface-variant">The base features a specialized coating that mimics the warmth of textile to the touch.</p>
+</div>
+</div>
+</section>
+<!-- S9. In Space -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<h3 class="text-caption-caps font-caption-caps mb-gutter opacity-50">IN CONTEXT</h3>
+<div class="grid grid-cols-1 gap-gutter md:grid-cols-3">
+<div class="space-y-4">
+<div class="aspect-[3/4] placeholder-box">
+<img alt="" class="w-full h-full object-cover" data-alt="A minimalist living room with a low sofa and a large abstract painting on the wall. A Lumina floor lamp stands next to the sofa, providing a warm and inviting glow. The overall mood is sophisticated and calm, with a focus on natural materials and a muted color palette. The image showcases the lamp's ability to create a cozy and intimate atmosphere in a modern home." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADQNIcVkoq6qa-05JdXP5sMoVWsYUUaEETZBqcIsW4yA_ZsGcb7UM_jQob8xjKSmHWNr2JiFkYOKaCW8-XuSBe4fK_r8mDTPDsSyI_VgwzenqEHD-9hOq3cTQR4QK7Vv07y_Pjit1JxLvQaOwVxy1GsNDIXtqOWZpL7xUoMiIO6W7f9BgDQ_3AIIxnI6t3HtpHVBsFvMPzUfaj6HxGXCHmw_eFsUiYQcG4cBCvZIE6V8WjEh0xpy3WFel8OpugyxfHbjbV8ud08wR6kQ">
+</div>
+<p class="text-caption-caps font-caption-caps opacity-70">LIVING CURATION</p>
+</div>
+<div class="space-y-4 md:mt-20">
+<div class="aspect-[3/4] placeholder-box">
+<img alt="" class="w-full h-full object-cover" data-alt="A minimalist home office with a sleek desk, an ergonomic chair, and a large window with a view of a city skyline. A Lumina desk lamp is placed on the desk, providing focused and glare-free illumination. The style is modern and professional, with a focus on productivity and well-being. The image highlights the lamp's functional benefits for a contemporary workspace." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEw2e6hdKEIrTTkph8iZzr0_aF5y95p43Jm9C-ygg51BN_uph-B8gSfwK7Hx4GpUfpd0giRy4MH1-t4kw7MlpT18oo_r2f-_pIH6ThFMWpV5t5QItsZm_1DQkNqk1jWyVhjRawYNWwDy8LxfbjDwcCVzhneZ2bMCZRAYDoOYkNMhO-6Ld3siKYeMMcUD-tAHyrw7-6q1fLX8Hzg7biE4GNSznKOGe_5ngWtyEuDCeh6fuu__Ih6xdwN5rAxro4nDDuNU4Fu64G_IbYnw">
+</div>
+<p class="text-caption-caps font-caption-caps opacity-70">FOCUSED WORKSPACE</p>
+</div>
+<div class="space-y-4">
+<div class="aspect-[3/4] placeholder-box">
+<img alt="" class="w-full h-full object-cover" data-alt="A minimalist dining room with a large wooden table and contemporary chairs. A pair of Lumina pendant lights hang over the table, creating a warm and elegant atmosphere for dining. The overall aesthetic is clean and modern, with a focus on simplicity and quality. The image demonstrates the lamp's ability to enhance the dining experience through its sophisticated design and lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDlDfJqGWpS2W2UZwgaIJCgE_i5QhQSuOtaKQYPN6Q06aRxLs4UX0ibfuHHREIt2LZzZjNb1-HUCmdKv8WeZ4HQmbw6qD3MJdV0WfflZ6o6ZPkp022wINDYrcs05oBmKB2e4WcGXZn9WufOf1VJ2qvjDrJ_FFdwGgmtn5OhJGGs64ZIqyHdmRaqxKusC26S318eyq89fMplHOBjvUEHGMyDhQCoxHIJSbihgf1sVNPfZUDBvFsVAjYvLHr-BuciClYJWaQb4k6DVD2KpA">
+</div>
+<p class="text-caption-caps font-caption-caps opacity-70">DINING ATMOSPHERE</p>
+</div>
+</div>
+</section>
+<!-- S10. Technical Notes -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="max-w-4xl mx-auto border-y border-on-surface/10 py-stack-md grid grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="col-span-2 md:col-span-1 mb-8 md:mb-0">
+<h5 class="text-caption-caps font-caption-caps mb-4 opacity-50">DIMENSIONS</h5>
+<ul class="text-label-num font-label-num space-y-2 text-on-surface-variant">
+<li class="">H: 420mm</li>
+<li class="">W: 180mm</li>
+<li class="">D: 180mm</li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-1 mb-8 md:mb-0">
+<h5 class="text-caption-caps font-caption-caps mb-4 opacity-50">PHOTOMETRICS</h5>
+<ul class="text-label-num font-label-num space-y-2 text-on-surface-variant">
+<li class="">2700K - 5000K</li>
+<li class="">CRI &gt; 95</li>
+<li class="">1200 Lumens Max</li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-1">
+<h5 class="text-caption-caps font-caption-caps mb-4 opacity-50">CONNECTIVITY</h5>
+<ul class="text-label-num font-label-num space-y-2 text-on-surface-variant">
+<li class="">Bluetooth 5.0</li>
+<li class="">Matter Ready</li>
+<li class="">USB-C Charging</li>
+</ul>
+</div>
+<div class="col-span-2 md:col-span-1">
+<h5 class="text-caption-caps font-caption-caps mb-4 opacity-50">WEIGHT</h5>
+<ul class="text-label-num font-label-num space-y-2 text-on-surface-variant">
+<li class="">1.2 kg</li>
+<li class="">Weighted Base</li>
+</ul>
+</div>
+</div>
+</section>
+<!-- S11. Closing -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pb-stack-xl" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<div class="text-caption-caps font-caption-caps mb-gutter opacity-50">DESIGN TEAM</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="space-y-4">
+<div class="aspect-square overflow-hidden bg-surface-container-highest">
+  <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXuOExR7RjhY8VZaTQ9fkmlpVJGsJsq9SkZd7amtVmPXCifgxyqUmYBVBznQEc02p2puBLfs20L-NahB82tdu5DNOcyhAKXnQ1zNObRAxyIk8qXGdIpwh6aM5-C1Ry0RYN1cdnEcS2T3qcV3J3yhsCZ73cyhokzQS-h-jTnXSPvsQ2lyTIIjvyWI7EOIdBSa3p8Kqot9yHfcA0vsMyammqJV-3PgA0YOl3lao0DG5guSxDdoP9rIVbokJ0tWB3J4MGqrgtlQ4pJzLkGg" alt="Yejun Cho" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500">
+</div>
+<div>
+<h4 class="text-headline-md font-headline-md">Yejun Cho</h4>
+<p class="text-caption-caps font-caption-caps opacity-60">Product Design</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-square overflow-hidden bg-surface-container-highest"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAC9zex3_EAKklSMTWsWPNZ3qYtSkEtHBPUrKdqh8YW-kHvo63xFlUIa0ahcpn7zA-nrYBQ38blzJy__UvtqMmNYEWYBaIgS_4CX8tpRTq9SEw_j6utUXe2fOx3FtInVSq6L5Cg5OgZsbzAPyKD477D4LVW390DI8kxCWRXr37eL6nzri-uLgskYLNY5KfrNthT361bwwuu58D6I7TGqteYP-Te4VQURBaandm4FF954YPczuUS0CbVEIV6KqmgxAa1YQ" alt="Chaewon Lee Profile" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"></div>
+<div>
+<h4 class="text-headline-md font-headline-md">Chaewon Lee</h4>
+<p class="text-caption-caps font-caption-caps opacity-60">Product Design</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="aspect-square overflow-hidden bg-surface-container-highest"><img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD_UoRp2qCpih-ASaZowbztb6yZez-EZIByTy2AXkfeAno0-B_WUvVvRroihICYP6rqv6HfaTnde9y-6xIlF_Pm0zZ0Sn01Pk1ZExPtj88gjeyic1aIzOzSLznTWZQj2sfv0GdPCA1Gf7AGzYp5dbCZI0o6z5sjZ-6Qcv-7ZryAd81og5kFteIIfDDU9F90o-NuoOMMLkPSSCqAe3pS06UZQjcMeE7YMQOWsCqv6f4gXg6rLmgC1TCGGssxX8GdA3C67g" alt="Hyunseo Lee" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500"></div>
+<div>
+<h4 class="text-headline-md font-headline-md">Hyunseo Lee</h4>
+<p class="text-caption-caps font-caption-caps opacity-60">UXUI Design</p>
+</div>
+</div>
+</div>
+</section><section class="min-h-[70vh] flex flex-col items-center justify-center text-center px-margin-mobile md:px-margin-desktop" style="opacity: 1; transform: translateY(0px); transition: 1s cubic-bezier(0.4, 0, 0.2, 1);">
+<h2 class="text-display-lg-mobile md:text-display-lg font-display-lg mb-12">Define your space<br>with light.</h2>
+<a class="line-button text-caption-caps font-caption-caps tracking-widest font-bold" href="#">EXPLORE THE COLLECTION</a>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-on-surface/10">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end w-full max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop pt-stack-xl pb-stack-sm">
+<div class="flex flex-col gap-6">
+<div class="text-headline-md font-headline-md text-on-surface">LUMINA NORDIC</div>
+<p class="text-label-num font-label-num text-on-surface-variant max-w-xs opacity-70">
+                    © 2024 LUMINA NORDIC — ALL RIGHTS RESERVED
+                </p>
+</div>
+<div class="flex flex-col md:flex-row gap-12 mt-12 md:mt-0">
+<a class="text-caption-caps font-caption-caps text-on-surface-variant hover:text-primary transition-colors duration-500" href="#">STUDIO CREDITS</a>
+<a class="text-caption-caps font-caption-caps text-on-surface-variant hover:text-primary transition-colors duration-500" href="#">IMPRINT</a>
+<a class="text-caption-caps font-caption-caps text-on-surface-variant hover:text-primary transition-colors duration-500" href="#">PRIVACY</a>
+</div>
+</div>
+</footer>
+<script>
+        function setMode(mode, color) {
+            // Update Buttons
+            document.querySelectorAll('.mode-btn').forEach(btn => {
+                btn.classList.remove('active-mode');
+                if(btn.dataset.mode === mode) btn.classList.add('active-mode');
+            });
+
+            // Update Overlay & BG
+            const overlay = document.getElementById('light-glow');
+            const section = document.getElementById('modes-section');
+            
+            overlay.style.backgroundColor = color;
+            
+            if(mode === 'night') {
+                document.body.classList.add('bg-[#1a1c1b]');
+                document.body.style.color = '#ffffff';
+                overlay.style.opacity = '0.1';
+            } else {
+                document.body.classList.remove('bg-[#1a1c1b]');
+                document.body.style.color = '#1a1c1c';
+                overlay.style.opacity = '0.3';
+            }
+        }
+
+        function updateFinish(name, color) {
+            document.getElementById('selected-finish').innerText = name;
+            const canvas = document.getElementById('product-canvas');
+            canvas.style.borderColor = color;
+            canvas.style.backgroundColor = color + '20'; // Semi-transparent
+        }
+
+        // Simple scroll reveal
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.style.opacity = '0';
+            section.style.transform = 'translateY(20px)';
+            section.style.transition = 'all 1s cubic-bezier(0.4, 0, 0.2, 1)';
+            observer.observe(section);
+        });
+    </script>
+
+
+
+
+
+
+
+
+
+
+</body></html>
